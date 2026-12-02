@@ -37,6 +37,7 @@ class LinUCBAgent:
         self._reset_statistics()
         # Hold decisions until the hand's terminal payoff is known.
         self.pending = []
+        self.last_scores = {}
         self.history = deque(maxlen=self.window_size) if variant == 'windowed' else None
 
     def _reset_statistics(self):
@@ -86,12 +87,17 @@ class LinUCBAgent:
             raise ValueError('No legal actions available')
         best_action = None
         best_score = float('-inf')
+        self.last_scores = {}
         for action_id in legal:
             name = self.action_names[action_id]
             inverse = np.linalg.inv(self.A[name])
             theta = np.linalg.solve(self.A[name], self.b[name])
             # LinUCB adds an uncertainty bonus to the predicted reward.
-            score = float(x @ theta + self.alpha * np.sqrt(max(0.0, x @ inverse @ x)))
+            predicted = float(x @ theta)
+            bonus = float(self.alpha * np.sqrt(max(0.0, x @ inverse @ x)))
+            score = predicted + bonus
+            self.last_scores[name] = {'predicted_reward': predicted,
+                                      'exploration_bonus': bonus, 'score': score}
             if score > best_score:
                 best_score, best_action = score, action_id
         self.pending.append((self.action_names[best_action], x))

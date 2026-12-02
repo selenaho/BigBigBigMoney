@@ -25,6 +25,9 @@ class RuleBasedAgent:
             preferences = ('check', 'call', 'fold', 'raise')
         else:
             preferences = ('check', 'fold', 'call', 'raise')
+        self.last_reason = ('Pair or king' if paired or rank == 'K' else
+                            'Unpaired queen' if rank == 'Q' else 'Unpaired jack')
+        self.last_preferences = preferences
         return choose_legal_action(preferences, state['legal_actions'], self.action_names)
 
     def eval_step(self, state):

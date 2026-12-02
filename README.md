@@ -23,6 +23,49 @@ python main.py --agent bayesian --opponent random --switch-every 25 --num-games 
 ```
 
 Each run creates a new `results/run-*` directory.
+
+### Follow a demo hand by hand
+
+Add `--demo` for a narrated terminal demo, or `--demo-step` to press Enter
+after each action:
+
+```sh
+python main.py --agent bayesian_windowed --opponent tight_aggressive maniac --switch-every 3 --num-games 6 --demo-step
+python main.py --agent linucb --num-games 5 --demo
+```
+
+The demo shows pre-action board/pot context and legal actions, the chosen action,
+and why it was selected: Bayesian estimated payoffs for each alternative,
+LinUCB predicted reward and exploration bonus, or the baseline's rule preference.
+Bayesian beliefs appear at decision time and after opponent observations.
+Hand results show payoff, cumulative payoff, and the running average.
+Style switches are labeled as spectator information hidden from the learner;
+noisy observations explicitly distinguish actual actions from what the learner
+saw. Private cards are omitted. Scores are estimates, and belief confidence
+does not guarantee correctness. The normal CSV logs are still saved.
+Without either flag, the usual compact output is retained. Closed input in
+step mode falls back to automatic playback. Press `Q + Enter` at any step
+prompt to quit, or press Ctrl-C at any time (including automatic playback).
+Exiting a live simulation retains logs already written; the current hand may
+be incomplete. Both controls exit cleanly without a traceback.
+
+Replay an existing run without running a new simulation:
+
+```sh
+python -m experiments.replay results/run-rnw2ffqe --step
+python -m experiments.replay results/run-rnw2ffqe --start-hand 24 --num-hands 5
+python -m experiments.replay results/experiment-suites/suite-20261202T171341Z/runs/run-4e8epvr8 --step
+```
+
+Omit `--step` to print automatically. Replay reads `config.json`, `hands.csv`,
+and `actions.csv`, plus `decisions.csv` and `beliefs.csv` when present.
+Bayesian logs include estimated action payoffs and beliefs. Existing LinUCB
+and baseline logs do not contain score breakdowns or rule explanations; replay
+labels those as unavailable. Running totals include earlier hands even when
+starting partway through a run. Replay does not modify the saved files.
+In step mode, press `Q + Enter` to quit early; Ctrl-C also stops replay at
+any time without changing the saved run.
+
 `config.json` records the seeds, opponent schedule, action mapping, and game count.
 `hands.csv` records strategy labels, changes, action counts, and final payoffs.
 `actions.csv` records pre-action public cards, total committed chips (`pot`),

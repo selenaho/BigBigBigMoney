@@ -11,6 +11,7 @@ from agents.bayesian_agent import BayesianAgent
 from agents.bayesian_model import ActionLikelihoodModel
 from experiments.calibrate_bayesian import calibrate_likelihoods
 from experiments.noise_layer import ObservationNoise
+from experiments.demo import Demo, DemoQuit
 from agents.rl_agent import LinUCBAgent
 from agents.rule_based_agent import RuleBasedAgent
 from opponents.strategies import OpponentAgent, build_policy_registry
@@ -59,7 +60,7 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                    noise_rate=0.0, noise_seed=None, linucb_alpha=1.0,
                    linucb_window_size=30, linucb_discount_factor=0.95,
                    bayesian_window_size=30, bayesian_decay_factor=0.95,
-                   experiment_metadata=None):
+                   experiment_metadata=None, demo=False, demo_step=False):
     """Evaluate one player-0 agent against switching player-1 policies.
 
     agent is rule_based, linucb, linucb_windowed, linucb_discounted,
@@ -96,6 +97,9 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
     opponent = OpponentAgent(registry[schedule.strategy_for_hand(0)], seed=seed + 1)
     agents = [learner, opponent]
     env.set_agents(agents)
+    narrator = Demo(env.actions, step=demo_step) if demo or demo_step else None
+    if narrator:
+        narrator.start(agent_name, num_games)
     root = Path(output_dir)
     root.mkdir(parents=True, exist_ok=True)
     run_dir = Path(tempfile.mkdtemp(prefix='run-', dir=root))
@@ -156,6 +160,8 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
         actions.writeheader()
         for index in range(num_games):
             strategy = schedule.strategy_for_hand(index)
+            if narrator:
+                narrator.hand(index + 1, num_games, strategy, previous)
             opponent.policy = registry[strategy]
             state, player_id = env.reset()
             begin_hook = getattr(learner, 'begin_hand', None)
@@ -187,6 +193,9 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                 raw = state['raw_obs']
                 observed_action = (noise.observe_action(action, state['legal_actions'])
                                    if player_id == 1 else action)
+                if narrator:
+                    narrator.action(decision, player_id, state, env.actions[action],
+                                    env.actions[observed_action], learner, elapsed)
                 actions.writerow({
                     'run_id': run_id, 'hand_id': index + 1,
                     'decision_index': decision, 'player_id': player_id,
@@ -224,11 +233,15 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                                        'street_action_record': list(observed_street_history)}
                         hook(observation, observed_action)
                     if isinstance(learner, BayesianAgent):
+                        if narrator:
+                            narrator.beliefs(learner)
                         beliefs.writerow({'run_id': run_id, 'hand_id': index + 1,
                                           'decision_index': decision, 'observed_action': env.actions[observed_action],
                                           'observations': learner.belief.observations,
                                           'posterior': json.dumps(learner.posterior),
                                           'entropy': -sum(p * math.log(p) for p in learner.posterior.values() if p > 0)})
+                if narrator:
+                    narrator.pause()
                 street_history.append((player_id, env.actions[action]))
                 observed_history.append((player_id, env.actions[observed_action]))
                 observed_street_history.append((player_id, env.actions[observed_action]))
@@ -238,6 +251,8 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
             if callable(reward_hook):
                 reward_hook(payoffs[0])
             total += float(payoffs[0])
+            if narrator:
+                narrator.result(float(payoffs[0]), total, index + 1, learner)
             hands.writerow({
                 'run_id': run_id, 'seed': seed, 'hand_id': index + 1,
                 'agent_0': agent_name, 'agent_1': strategy,
@@ -255,6 +270,10 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--num-games', type=positive_int, default=100)
+    parser.add_argument('--demo', action='store_true',
+                        help='Narrate actions, decision explanations, beliefs, and hand results')
+    parser.add_argument('--demo-step', action='store_true',
+                        help='Enable demo and wait for Enter after each action')
     parser.add_argument('--seed', type=int, default=42)
     parser.add_argument('--agent', choices=['rule_based', 'linucb', 'linucb_windowed',
                                             'linucb_discounted', 'bayesian', 'bayesian_windowed',
@@ -293,9 +312,13 @@ def main():
                        linucb_window_size=args.linucb_window_size,
                        linucb_discount_factor=args.linucb_discount_factor,
                        bayesian_window_size=args.bayesian_window_size,
-                       bayesian_decay_factor=args.bayesian_decay_factor)
+                       bayesian_decay_factor=args.bayesian_decay_factor,
+                       demo=args.demo, demo_step=args.demo_step)
     except ValueError as exc:
         parser.error(str(exc))
+    except (DemoQuit, KeyboardInterrupt):
+        print('\nSimulation stopped. Any logs already written are retained; '
+              'the current hand may be incomplete.')
 
 
 if __name__ == '__main__':
