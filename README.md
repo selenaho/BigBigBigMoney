@@ -128,8 +128,9 @@ One noisy observation is shared by the learner's opponent-action callback and
 its full-hand and current-street action histories. The opponent and game environment
 use actual actions; cards, pot sizes, legal moves, rewards, and strategy labels
 are not corrupted. Calibration continues to use clean simulated actions.
-Rule-based and current LinUCB agents do not consume opponent action histories,
-so their behavior is unaffected by this noise model.
+Rule-based agents do not consume opponent action histories. LinUCB uses the
+opponent's current-street raise, call, and fold rates and observed-action count,
+so this noise model can affect its context when an opponent action is corrupted.
 
 Noise uses an independent random generator (`--noise-seed`, default `seed + 2`).
 `config.json` records its rate, seed, and model. In `actions.csv`, `action` and

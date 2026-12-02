@@ -57,7 +57,7 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                    switch_every=25, output_dir='results', policy_registry=None, *, agent='rule_based',
                    likelihood_path=None, calibration_hands=2000, calibration_seed=1729,
                    noise_rate=0.0, noise_seed=None, linucb_alpha=1.0,
-                   linucb_window_size=100, linucb_discount_factor=0.99,
+                   linucb_window_size=30, linucb_discount_factor=0.95,
                    bayesian_window_size=30, bayesian_decay_factor=0.95):
     """Evaluate one player-0 agent against switching player-1 policies.
 

@@ -32,7 +32,7 @@ class LinUCBAgent:
         self.discount_factor = float(discount_factor) if variant == 'discounted' else None
         self.name = {'standard': 'linucb', 'windowed': 'linucb_windowed',
                      'discounted': 'linucb_discounted'}[variant]
-        self.dimension = 9
+        self.dimension = 13
         # Each action has its own linear reward model; identity matrices start with uncertainty.
         self._reset_statistics()
         # Hold decisions until the hand's terminal payoff is known.
@@ -61,6 +61,13 @@ class LinUCBAgent:
         total_pot = float(sum(chips))
         own_chips = float(raw.get('my_chips', 0))
         round_number = float(raw.get('round_counter', 0))
+        opponent_actions = [action for player, action in state.get('street_action_record', ())
+                            if player == 1]
+        opponent_action_count = len(opponent_actions)
+        denominator = max(opponent_action_count, 1)
+        opponent_raise_rate = opponent_actions.count('raise') / denominator
+        opponent_call_rate = opponent_actions.count('call') / denominator
+        opponent_fold_rate = opponent_actions.count('fold') / denominator
         # Bounded scales keep the linear model numerically well behaved.
         return np.asarray([
             1.0, hand_rank, public_rank, paired,
@@ -68,6 +75,8 @@ class LinUCBAgent:
             min(round_number / 2.0, 1.0),
             float(any(self.action_names[i] == 'raise' for i in state['legal_actions'])),
             float(any(self.action_names[i] == 'call' for i in state['legal_actions'])),
+            opponent_raise_rate, opponent_call_rate, opponent_fold_rate,
+            min(opponent_action_count / 4.0, 1.0),
         ], dtype=float)
 
     def step(self, state):
