@@ -27,7 +27,7 @@ def positive_int(value):
 
 def build_evaluated_agent(agent, action_names, *, likelihood_model=None,
                           linucb_alpha=1.0, linucb_window_size=100,
-                          linucb_discount_factor=0.99, bayesian_window_size=50,
+                          linucb_discount_factor=0.99, bayesian_window_size=30,
                           bayesian_decay_factor=0.95):
     """Select player 0's strategy"""
     if isinstance(agent, str):
@@ -58,7 +58,7 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                    likelihood_path=None, calibration_hands=2000, calibration_seed=1729,
                    noise_rate=0.0, noise_seed=None, linucb_alpha=1.0,
                    linucb_window_size=100, linucb_discount_factor=0.99,
-                   bayesian_window_size=50, bayesian_decay_factor=0.95):
+                   bayesian_window_size=30, bayesian_decay_factor=0.95):
     """Evaluate one player-0 agent against switching player-1 policies.
 
     agent is rule_based, linucb, linucb_windowed, linucb_discounted,
@@ -265,7 +265,7 @@ def main():
                         help='Number of completed hands between opponent strategy switches')
     parser.add_argument('--output-dir', type=Path, default=Path('results'))
     parser.add_argument('--likelihood-model', type=Path)
-    parser.add_argument('--bayesian-window-size', type=positive_int, default=50,
+    parser.add_argument('--bayesian-window-size', type=positive_int, default=30,
                         help='Number of recent opponent actions kept by bayesian_windowed')
     parser.add_argument('--bayesian-decay-factor', type=float, default=0.95,
                         help='Past-evidence weight per opponent observation for bayesian_decay (0 < gamma < 1)')

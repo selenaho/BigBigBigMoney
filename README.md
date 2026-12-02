@@ -85,7 +85,7 @@ Starts with equal probabilities for six opponent styles: `tight_aggressive`,
 `loose_aggressive`, `tight_passive`, `loose_passive`, `maniac`, and `calling_station`.
 Updates beliefs after each opponent action. `--agent bayesian` retains all
 historical evidence. `--agent bayesian_windowed` uses only the latest
-`--bayesian-window-size` opponent observations (default 50). The window spans
+`--bayesian-window-size` opponent observations (default 30). The window spans
 hands and switches; it counts opponent actions, not hands. The original prior
 stays fixed, and old likelihood contributions are removed as new ones arrive.
 `--agent bayesian_decay` gradually discounts older evidence using
@@ -96,7 +96,7 @@ Opponent private cards and true strategy labels are hidden from the agent.
 
 ```sh
 python main.py --agent bayesian --opponent tight_aggressive maniac --switch-every 100 --num-games 1000
-python main.py --agent bayesian_windowed --bayesian-window-size 50 --opponent tight_aggressive maniac --switch-every 100 --num-games 1000
+python main.py --agent bayesian_windowed --bayesian-window-size 30 --opponent tight_aggressive maniac --switch-every 100 --num-games 1000
 python main.py --agent bayesian_decay --bayesian-decay-factor 0.95 --opponent tight_aggressive maniac --switch-every 100 --num-games 1000
 ```
 
