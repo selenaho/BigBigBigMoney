@@ -1,0 +1,948 @@
+{
+  "suite_id": "suite-20261202T171341Z",
+  "assumptions": {
+    "seeds_are_paired_across_agents_and_conditions": true,
+    "learner_variants": [
+      "rule_based",
+      "linucb",
+      "linucb_windowed",
+      "linucb_discounted",
+      "bayesian",
+      "bayesian_windowed",
+      "bayesian_decay"
+    ],
+    "linucb_window_size": 30,
+    "bayesian_window_size": 30,
+    "linucb_discount_factor": 0.95,
+    "bayesian_decay_factor": 0.95,
+    "linucb_alpha": 1.0,
+    "games_per_run": 100,
+    "stationary_noise_rate": 0.0,
+    "noise_styles": [
+      "tight_passive",
+      "maniac"
+    ],
+    "noise_rates": [
+      0.0,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "similarity_switch_interval_hands": 100,
+    "similarity_metric": "mean_jensen_shannon_divergence_base_2",
+    "similarity_context_source": "uniform-legal-action rollouts in Leduc Holdem",
+    "similarity_context_seed": 314159,
+    "similarity_context_count": 1000,
+    "recovery_target": "stationary mean reward for learner and new opponent style",
+    "recovery_window_hands": 10,
+    "recovery_tolerance_chips_per_hand": 0.25,
+    "recovery_sustain_hands": 3,
+    "unrecovered_switches": "capped at segment length for restricted mean; also reported as failures"
+  },
+  "seeds": [
+    101,
+    102
+  ],
+  "conditions": [
+    {
+      "experiment": "stationary",
+      "condition_id": "style-tight_aggressive",
+      "opponents": [
+        "tight_aggressive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "tight_aggressive"
+      }
+    },
+    {
+      "experiment": "stationary",
+      "condition_id": "style-loose_aggressive",
+      "opponents": [
+        "loose_aggressive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "loose_aggressive"
+      }
+    },
+    {
+      "experiment": "stationary",
+      "condition_id": "style-tight_passive",
+      "opponents": [
+        "tight_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "tight_passive"
+      }
+    },
+    {
+      "experiment": "stationary",
+      "condition_id": "style-loose_passive",
+      "opponents": [
+        "loose_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "loose_passive"
+      }
+    },
+    {
+      "experiment": "stationary",
+      "condition_id": "style-maniac",
+      "opponents": [
+        "maniac"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "maniac"
+      }
+    },
+    {
+      "experiment": "stationary",
+      "condition_id": "style-calling_station",
+      "opponents": [
+        "calling_station"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "calling_station"
+      }
+    },
+    {
+      "experiment": "switching_frequency",
+      "condition_id": "interval-25",
+      "opponents": [
+        "random"
+      ],
+      "switch_every": 25,
+      "noise_rate": 0.0,
+      "condition": {
+        "switch_interval_hands": 25,
+        "schedule": "seeded_random_over_six_styles"
+      }
+    },
+    {
+      "experiment": "switching_frequency",
+      "condition_id": "interval-50",
+      "opponents": [
+        "random"
+      ],
+      "switch_every": 50,
+      "noise_rate": 0.0,
+      "condition": {
+        "switch_interval_hands": 50,
+        "schedule": "seeded_random_over_six_styles"
+      }
+    },
+    {
+      "experiment": "switching_frequency",
+      "condition_id": "interval-100",
+      "opponents": [
+        "random"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "switch_interval_hands": 100,
+        "schedule": "seeded_random_over_six_styles"
+      }
+    },
+    {
+      "experiment": "switching_frequency",
+      "condition_id": "interval-200",
+      "opponents": [
+        "random"
+      ],
+      "switch_every": 200,
+      "noise_rate": 0.0,
+      "condition": {
+        "switch_interval_hands": 200,
+        "schedule": "seeded_random_over_six_styles"
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "tight_passive-noise-0",
+      "opponents": [
+        "tight_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "tight_passive",
+        "noise_rate": 0.0
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "tight_passive-noise-0.1",
+      "opponents": [
+        "tight_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.1,
+      "condition": {
+        "opponent_style": "tight_passive",
+        "noise_rate": 0.1
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "tight_passive-noise-0.2",
+      "opponents": [
+        "tight_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.2,
+      "condition": {
+        "opponent_style": "tight_passive",
+        "noise_rate": 0.2
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "tight_passive-noise-0.4",
+      "opponents": [
+        "tight_passive"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.4,
+      "condition": {
+        "opponent_style": "tight_passive",
+        "noise_rate": 0.4
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "maniac-noise-0",
+      "opponents": [
+        "maniac"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.0,
+      "condition": {
+        "opponent_style": "maniac",
+        "noise_rate": 0.0
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "maniac-noise-0.1",
+      "opponents": [
+        "maniac"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.1,
+      "condition": {
+        "opponent_style": "maniac",
+        "noise_rate": 0.1
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "maniac-noise-0.2",
+      "opponents": [
+        "maniac"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.2,
+      "condition": {
+        "opponent_style": "maniac",
+        "noise_rate": 0.2
+      }
+    },
+    {
+      "experiment": "observation_noise",
+      "condition_id": "maniac-noise-0.4",
+      "opponents": [
+        "maniac"
+      ],
+      "switch_every": 2000,
+      "noise_rate": 0.4,
+      "condition": {
+        "opponent_style": "maniac",
+        "noise_rate": 0.4
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "similar-loose_passive-calling_station-starts-loose_passive",
+      "opponents": [
+        "loose_passive",
+        "calling_station"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "similar",
+        "similarity_pair": [
+          "loose_passive",
+          "calling_station"
+        ],
+        "similarity_score": 0.05811787288298427,
+        "starting_style": "loose_passive",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "similar-loose_passive-calling_station-starts-calling_station",
+      "opponents": [
+        "calling_station",
+        "loose_passive"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "similar",
+        "similarity_pair": [
+          "loose_passive",
+          "calling_station"
+        ],
+        "similarity_score": 0.05811787288298427,
+        "starting_style": "calling_station",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "similar-tight_passive-loose_passive-starts-tight_passive",
+      "opponents": [
+        "tight_passive",
+        "loose_passive"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "similar",
+        "similarity_pair": [
+          "tight_passive",
+          "loose_passive"
+        ],
+        "similarity_score": 0.06818833896668514,
+        "starting_style": "tight_passive",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "similar-tight_passive-loose_passive-starts-loose_passive",
+      "opponents": [
+        "loose_passive",
+        "tight_passive"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "similar",
+        "similarity_pair": [
+          "tight_passive",
+          "loose_passive"
+        ],
+        "similarity_score": 0.06818833896668514,
+        "starting_style": "loose_passive",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "distinct-tight_passive-maniac-starts-tight_passive",
+      "opponents": [
+        "tight_passive",
+        "maniac"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "distinct",
+        "similarity_pair": [
+          "tight_passive",
+          "maniac"
+        ],
+        "similarity_score": 0.5349459478500127,
+        "starting_style": "tight_passive",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "distinct-tight_passive-maniac-starts-maniac",
+      "opponents": [
+        "maniac",
+        "tight_passive"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "distinct",
+        "similarity_pair": [
+          "tight_passive",
+          "maniac"
+        ],
+        "similarity_score": 0.5349459478500127,
+        "starting_style": "maniac",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "distinct-maniac-calling_station-starts-maniac",
+      "opponents": [
+        "maniac",
+        "calling_station"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "distinct",
+        "similarity_pair": [
+          "maniac",
+          "calling_station"
+        ],
+        "similarity_score": 0.5898502358637759,
+        "starting_style": "maniac",
+        "switch_interval_hands": 100
+      }
+    },
+    {
+      "experiment": "strategy_similarity",
+      "condition_id": "distinct-maniac-calling_station-starts-calling_station",
+      "opponents": [
+        "calling_station",
+        "maniac"
+      ],
+      "switch_every": 100,
+      "noise_rate": 0.0,
+      "condition": {
+        "similarity_group": "distinct",
+        "similarity_pair": [
+          "maniac",
+          "calling_station"
+        ],
+        "similarity_score": 0.5898502358637759,
+        "starting_style": "calling_station",
+        "switch_interval_hands": 100
+      }
+    }
+  ],
+  "similarity_pairs": {
+    "method": "mean_jensen_shannon_divergence_base_2",
+    "context_source": "uniform-legal-action rollouts in Leduc Holdem",
+    "context_seed": 314159,
+    "context_count": 1000,
+    "similar": [
+      {
+        "styles": [
+          "loose_passive",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.05811787288298427
+      },
+      {
+        "styles": [
+          "tight_passive",
+          "loose_passive"
+        ],
+        "mean_js_divergence": 0.06818833896668514
+      }
+    ],
+    "distinct": [
+      {
+        "styles": [
+          "tight_passive",
+          "maniac"
+        ],
+        "mean_js_divergence": 0.5349459478500127
+      },
+      {
+        "styles": [
+          "maniac",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.5898502358637759
+      }
+    ],
+    "all_pairs_ranked": [
+      {
+        "styles": [
+          "loose_passive",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.05811787288298427
+      },
+      {
+        "styles": [
+          "tight_passive",
+          "loose_passive"
+        ],
+        "mean_js_divergence": 0.06818833896668514
+      },
+      {
+        "styles": [
+          "tight_aggressive",
+          "loose_aggressive"
+        ],
+        "mean_js_divergence": 0.09324388389050026
+      },
+      {
+        "styles": [
+          "loose_aggressive",
+          "maniac"
+        ],
+        "mean_js_divergence": 0.10678927395742314
+      },
+      {
+        "styles": [
+          "tight_aggressive",
+          "tight_passive"
+        ],
+        "mean_js_divergence": 0.11509205185912844
+      },
+      {
+        "styles": [
+          "tight_aggressive",
+          "loose_passive"
+        ],
+        "mean_js_divergence": 0.17510907963979194
+      },
+      {
+        "styles": [
+          "loose_aggressive",
+          "loose_passive"
+        ],
+        "mean_js_divergence": 0.18096186545772167
+      },
+      {
+        "styles": [
+          "tight_passive",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.19175689676517488
+      },
+      {
+        "styles": [
+          "loose_aggressive",
+          "tight_passive"
+        ],
+        "mean_js_divergence": 0.24923992449577592
+      },
+      {
+        "styles": [
+          "tight_aggressive",
+          "maniac"
+        ],
+        "mean_js_divergence": 0.3071328883828557
+      },
+      {
+        "styles": [
+          "loose_aggressive",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.3398136805438609
+      },
+      {
+        "styles": [
+          "tight_aggressive",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.37372293768864906
+      },
+      {
+        "styles": [
+          "loose_passive",
+          "maniac"
+        ],
+        "mean_js_divergence": 0.4445613655606734
+      },
+      {
+        "styles": [
+          "tight_passive",
+          "maniac"
+        ],
+        "mean_js_divergence": 0.5349459478500127
+      },
+      {
+        "styles": [
+          "maniac",
+          "calling_station"
+        ],
+        "mean_js_divergence": 0.5898502358637759
+      }
+    ]
+  },
+  "likelihood_model": "results/experiment-suites/suite-20261202T171341Z/likelihoods.json",
+  "runs": [
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ufoizgde",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cr6exjkk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rvb9y_zu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-9ooznwf6",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tnkkds8w",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-eu1_f2j3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-szaybjpe",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s2t8rwi2",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-r01qrclm",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0rw9zpti",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5tbw_1ml",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-dqxiuu1m",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nidg_ul0",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ch_3wgmy",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ydg1po0n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nk9il3ay",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gspwb2o9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pme0t6lf",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-bugib6b2",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-v7x2tgmq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-p_w5_jyz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6ib4b8cl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-614gkgy1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j_ntca9u",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-hcjcms4n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-vmv2dxl3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sewp70i1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2e1_d4vi",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-o8ji2ykx",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0qf64o13",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nxbuwu28",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q64hnaeb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-1arugkux",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-u9q8hsop",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gy1jux8j",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-09psyliu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q40a3ht6",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nxefio7c",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-3_tlv9y4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_s5tuc53",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-06h90ll9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cjg3sks5",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qmip4f08",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-e59w6avs",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_jmktvkw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-o32cnrzn",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tfgv2cfa",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wa2isca4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4kpm9be0",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-iq9hbju7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ibqvftoq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ap359nto",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5wrv1niz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-b89fp51f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-35acxjuk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-v_4ecgdb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-in56y11n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rgg9cru1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-e8f8ml6e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-3fi7jyf9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-038rxonl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-uq7fvewg",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-k_qvl_5f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qjgi670j",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-u66grp7j",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7brmypzq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-f4iwln40",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gqi39acg",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5l7cmhng",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-w4qzu1gf",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0gevo5y3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fles0qc8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-d5jyqt_8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-3k285opa",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gqc1gbcx",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-uprzoojs",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4zojqi5r",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-o_8iwprt",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-a7d_fvji",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-8tdbgzqs",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-vo16dw6w",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-d1yxd7hd",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wphej_03",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4dxd6_eg",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zg53c74e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2dpaffdz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-235ugebq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nbsv1_jm",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-28zz_4br",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-764x9imj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-oosbcv77",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qgx0876g",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-y9j2w6n4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-i19qhvxk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-mtclhgoj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-687wtne7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j_qooxzd",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ox8kw3i1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q9v2nfi7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-n_mtgpao",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-i_53fjq6",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-__yax9bj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j93avcl1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-9e51qrq3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0ove7nc9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-st4otn7h",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xxy387ov",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-my_aq2ha",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-t8tae5zv",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rk0tb0_h",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-u8zctdyf",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-96l__i0z",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xrxpwzfz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rvdixlcg",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-a9vk2qly",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-smfomi1a",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jj2wi613",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nxc_cnwi",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rswsid8s",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-v0h8ipp_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-a8uokclq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-g7v09z2u",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ryds7_43",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5hhnat2_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5z8v6aiw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-idq8ogpn",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fssrv61n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-dxecjruj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-dxduqbnw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-dvac2v9i",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0rdw3uoe",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-osyis6dv",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s3kdtv7r",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gbjamux7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-73roob3t",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-brdnx24x",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_hk6yxhe",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-05c1onpm",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-e1q14j8x",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sg_0qipk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wrrjch9g",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-71ik_8_s",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tqzg1irf",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tiauwrq9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5ixtmyi6",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-f88ni2bn",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-f3pkfg79",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-8jrixju3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sxbc8l7y",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-27djnzvd",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qt0r53v2",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_fcw42f1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ot_n2_qs",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zg04xs6y",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7csfcr7f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-i_z9752g",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wefwyfdm",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pgubn5pg",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-8br1_7dm",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-oga02hzy",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-n8o5lf7r",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-v48tv0i_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-embfe_ds",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sikpvxie",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-mmve03kb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-15db0cje",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-w6rq5kq8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fv9rx9s5",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-w8kyisz8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2mnyt9ik",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-1doj563a",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_22ljle4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7gg_st1r",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6bmfp514",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-9s6kbe31",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-49561x_k",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7dnmzs0t",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-m_s2dbsp",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-aqsehmjh",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-uzi6kw66",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-hixxq41e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5xfex81e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s424q2n_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-aaid92cp",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ybucs0pn",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zek0hx5r",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-78sokhz5",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-hkcgh5pc",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4u767_hk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lvky4xqr",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-emc9wdu4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-x6kpkpet",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-nd80t09x",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-agsue17z",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-3nbhhqoe",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6n7w0uwq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-m26i3xy7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ihrivdzb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-90yeowln",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-o5bkf_i_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ns3mo50c",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-kmegc4hj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7_nwb6nb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j5mcxprt",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fiu2te6d",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-rwktbwpu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-h_qmhg_e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ok86uihx",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s59254n7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4qacgj0c",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-yoo9962o",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-k7rh_nr0",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pmvq_kp8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-b6l_sa8f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-eorgrfdu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-19py7vnj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6cxlmevi",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-bmazzm5e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-96dolyqa",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jid96qfr",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cmp8ppx1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-x8lfvzs4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7nv2a9iw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lrfvry0h",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zm7ggnns",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ty86g6rn",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q30c_1t1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ajlpwrks",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-vjbpu50c",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-h_mhbpad",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ylj40udu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7l9_k1p2",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-x3e__pwt",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-w44oss95",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lh9ls6g_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-9kvd4mir",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lxsk9u1l",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-suwuon43",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-dbo4811u",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j7pn2ppw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ni62rtmo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7rjyb2am",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-la0zx2co",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pwq6q4eo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-mowaxw5e",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-l3u4igby",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7i4naflj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xzqyua49",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-coml77qz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-m5uz_8_5",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-12t4g4p1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zilrw9ju",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0ach64qw",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-c0_qsp46",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-c59ug76b",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-1xdb2ozr",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-a2v2ups8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2mh129n7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-huct5_cc",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lb08kkzk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pv_a4_wa",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-akuz4hde",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0ybf8sy7",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-uo5y5sxv",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-p35w_v9l",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-3y60odkb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-i3rwhoh_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-oovlvan8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-g59dbcro",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0dahv92n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ebv_4zua",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-gb7cbs_f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xwaxp5dh",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xwl3s7hz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_y32n_ap",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ysmzyjd1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2orbium_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s56x8pe_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-aic9gvjo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-vitjuwyz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q5vf87bs",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6u3gex1v",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-f6r6iyla",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fc7wnvc5",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qsstootz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-0unr09ba",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lupsj3fz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-m0npccge",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4clx4qny",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pwahl9ki",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q2sm09nz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-k8vl29mu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-uagx64zx",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-k2xbkz50",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-osnw7t3n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wfv3abiz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_aqwhin9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sz9v3gk8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xuuikqyo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-d7xbq3lk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-zojlmrkb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_1ah0prk",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-g3e6koet",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_woigmyb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-8wsaea8g",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jjmvgbm9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tqbqkm0f",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-z1w_q_hh",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ojqiomwo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j_z1i6aq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fjd3kpzl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-n0yhhyas",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5cxdy5vo",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-1lxw7etc",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cou7uup6",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-lxi641nl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-1lc0eize",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_90ew33b",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-v5ooi2y_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-tas8m5s_",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-6yzje80k",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-mie63p9y",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xd2eecg1",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-g9tatuii",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-z0au1bbl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-t92blyj9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-_h580wdx",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-vsw_amgl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-4e8epvr8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-obf4ovfu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ablktax3",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-kbiyj4ra",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-sykrqj3n",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-j9pyhqtj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-9ct9f4gc",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-l0s1nm6d",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2m5effbi",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-xh6x7kwy",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-7y0rbcwh",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-izygzavq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-5gu19lzl",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-t0v8uyw9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-wmqu4la8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-oaeqezb8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jr6g4b1b",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-953akw02",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-qqqtyua8",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-s6ma87yz",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-ttgvuwa4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-btljl0fr",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-l9hpz5mj",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-q7su1omu",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jod6qz62",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-pzqq54vt",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-jq5vhwnr",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-2p43nzrq",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-fhifuz4d",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-x8a8m0x9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cs4d4qk4",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-hvd5gprb",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-cn4kbvo9",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-mcwf4frv",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-do5nndjh",
+    "/Users/selenaho/git/BigBigBigMoney/results/experiment-suites/suite-20261202T171341Z/runs/run-m25xnl1u"
+  ]
+}

@@ -1,0 +1,13 @@
+experiment,condition_id,learner,runs,mean_restricted_recovery_hands,recovery_ci_low,recovery_ci_high,recovery_rate,recovery_rate_ci_low,recovery_rate_ci_high
+switching_frequency,interval-25,bayesian,2,14.333333333333332,14.0,14.666666666666666,1.0,1.0,1.0
+switching_frequency,interval-25,bayesian_decay,2,15.0,15.0,15.0,1.0,1.0,1.0
+switching_frequency,interval-25,bayesian_windowed,2,15.5,14.666666666666666,16.333333333333332,0.8333333333333333,0.6666666666666666,1.0
+switching_frequency,interval-25,linucb,2,19.166666666666664,16.333333333333332,22.0,0.8333333333333333,0.6666666666666666,1.0
+switching_frequency,interval-25,linucb_discounted,2,14.166666666666666,12.0,16.333333333333332,0.8333333333333333,0.6666666666666666,1.0
+switching_frequency,interval-25,linucb_windowed,2,15.666666666666666,15.0,16.333333333333332,1.0,1.0,1.0
+switching_frequency,interval-50,bayesian,2,15.5,12.0,19.0,1.0,1.0,1.0
+switching_frequency,interval-50,bayesian_decay,2,17.0,12.0,22.0,1.0,1.0,1.0
+switching_frequency,interval-50,bayesian_windowed,2,15.5,12.0,19.0,1.0,1.0,1.0
+switching_frequency,interval-50,linucb,2,21.0,19.0,23.0,1.0,1.0,1.0
+switching_frequency,interval-50,linucb_discounted,2,12.0,12.0,12.0,1.0,1.0,1.0
+switching_frequency,interval-50,linucb_windowed,2,31.0,12.0,50.0,0.5,0.0,1.0

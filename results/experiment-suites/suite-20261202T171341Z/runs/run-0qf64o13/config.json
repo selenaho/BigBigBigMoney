@@ -1,0 +1,44 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 100,
+  "seed": 101,
+  "opponent_seed": 102,
+  "opponents": [
+    "tight_passive"
+  ],
+  "opponent_schedule": {
+    "mode": "ordered",
+    "seed": null,
+    "strategies": [
+      "tight_passive"
+    ]
+  },
+  "switch_every": 2000,
+  "learner": "linucb",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.0,
+    "seed": 103,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "stationary",
+    "condition_id": "style-tight_passive",
+    "condition": {
+      "opponent_style": "tight_passive"
+    },
+    "replicate_seed": 101,
+    "suite_id": "suite-20261202T171341Z"
+  },
+  "linucb": {
+    "variant": "standard",
+    "alpha": 1.0
+  }
+}

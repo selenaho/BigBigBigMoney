@@ -1,0 +1,51 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 2000,
+  "seed": 119,
+  "opponent_seed": 120,
+  "opponents": [
+    "random"
+  ],
+  "opponent_schedule": {
+    "mode": "random",
+    "seed": 122,
+    "strategies": [
+      "tight_aggressive",
+      "loose_aggressive",
+      "tight_passive",
+      "loose_passive",
+      "maniac",
+      "calling_station"
+    ]
+  },
+  "switch_every": 50,
+  "learner": "linucb_discounted",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.0,
+    "seed": 121,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "switching_frequency",
+    "condition_id": "interval-50",
+    "condition": {
+      "switch_interval_hands": 50,
+      "schedule": "seeded_random_over_six_styles"
+    },
+    "replicate_seed": 119,
+    "suite_id": "suite-20261202T172233Z"
+  },
+  "linucb": {
+    "variant": "discounted",
+    "alpha": 1.0,
+    "discount_factor": 0.95
+  }
+}

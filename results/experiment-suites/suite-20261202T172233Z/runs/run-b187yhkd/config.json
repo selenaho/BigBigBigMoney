@@ -1,0 +1,75 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 2000,
+  "seed": 104,
+  "opponent_seed": 105,
+  "opponents": [
+    "tight_passive",
+    "loose_passive"
+  ],
+  "opponent_schedule": {
+    "mode": "ordered",
+    "seed": null,
+    "strategies": [
+      "tight_passive",
+      "loose_passive"
+    ]
+  },
+  "switch_every": 100,
+  "learner": "bayesian_decay",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.0,
+    "seed": 106,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "strategy_similarity",
+    "condition_id": "similar-tight_passive-loose_passive-starts-tight_passive",
+    "condition": {
+      "similarity_group": "similar",
+      "similarity_pair": [
+        "tight_passive",
+        "loose_passive"
+      ],
+      "similarity_score": 0.07241042035209748,
+      "starting_style": "tight_passive",
+      "switch_interval_hands": 100
+    },
+    "replicate_seed": 104,
+    "suite_id": "suite-20261202T172233Z"
+  },
+  "bayesian": {
+    "variant": "decay",
+    "strategies": [
+      "tight_aggressive",
+      "loose_aggressive",
+      "tight_passive",
+      "loose_passive",
+      "maniac",
+      "calling_station"
+    ],
+    "prior": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "calibration": {
+      "hands_per_strategy": 2000,
+      "seed": 1729,
+      "probe": "alternating seats; random and rule_based"
+    },
+    "planner": "one response then showdown; optimal fold/call to raise",
+    "decay_factor": 0.95
+  }
+}

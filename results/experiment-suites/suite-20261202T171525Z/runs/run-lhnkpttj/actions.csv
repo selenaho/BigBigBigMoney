@@ -1,0 +1,1569 @@
+run_id,hand_id,decision_index,player_id,public_card,pot,player_chips,legal_actions,action_id,action,observed_action_id,observed_action,noise_applied
+run-lhnkpttj,1,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,1,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,1,3,1,SJ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,1,4,0,SJ,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,2,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,2,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,2,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,2,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,3,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,4,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,4,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,4,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,4,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,4,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,4,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,5,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,5,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,6,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,6,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,6,3,1,HK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,6,4,0,HK,8,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,7,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,7,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,8,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,8,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,9,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,9,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,9,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,9,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,10,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,11,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,11,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,11,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,11,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,11,5,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,12,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,12,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,12,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,12,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,12,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,12,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,13,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,14,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,15,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,15,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,16,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,16,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,16,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,16,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,17,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,17,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,18,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,19,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,19,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,20,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,20,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,20,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,20,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,20,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,21,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,22,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,22,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,23,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,23,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,24,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,24,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,24,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,24,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,24,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,24,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,25,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,25,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,25,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,25,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,25,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,25,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,26,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,27,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,27,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,27,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,27,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,27,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,27,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,28,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,28,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,28,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,28,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,28,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,28,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,29,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,29,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,29,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,29,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,29,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,29,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,30,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,30,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,31,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,31,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,31,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,31,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",3,check,1,raise,1
+run-lhnkpttj,31,5,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,31,6,1,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,31,7,0,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,32,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,32,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,32,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,32,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,32,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,32,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,33,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,34,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,34,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,34,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,34,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,34,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,34,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,35,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,35,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,35,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,35,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,35,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,35,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,36,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,36,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,36,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,36,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,36,5,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,37,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,37,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,37,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,37,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,37,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,37,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,38,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,38,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,39,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,39,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,39,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,39,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,39,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,39,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,40,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,40,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,40,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,40,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,41,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,41,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,41,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,41,4,0,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,41,5,1,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,41,6,0,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,42,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,42,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,42,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,42,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,43,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,43,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,43,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,43,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,44,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,44,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,44,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,44,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,44,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,44,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,45,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,45,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,45,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,45,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,45,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,45,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,46,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,46,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,46,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,46,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,46,5,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,47,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,47,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,48,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,48,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,48,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,48,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,49,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,49,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,49,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,49,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,49,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,49,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,50,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,50,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,50,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,50,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,50,5,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,51,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,51,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,51,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,51,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,51,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,51,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,52,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,52,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,53,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,53,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,53,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,53,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,54,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,54,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,54,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,54,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,54,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,54,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,55,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,55,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,55,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,55,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,55,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,55,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,56,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,56,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,56,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,56,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,56,5,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,56,6,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,56,7,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,57,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,57,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,57,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,57,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,57,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,57,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,58,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,58,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,58,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,58,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,58,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,59,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,59,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,59,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,59,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,59,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,59,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,60,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,60,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,61,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,61,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,61,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,61,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,62,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,62,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,62,3,0,SJ,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,62,4,1,SJ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,62,5,0,SJ,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,63,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,63,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,63,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,63,4,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,63,5,1,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,63,6,0,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,64,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,64,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,64,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,64,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,64,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,64,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,65,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,65,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,65,3,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,65,4,0,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,65,5,1,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,65,6,0,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,66,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,66,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,66,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,66,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,66,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,66,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,67,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,67,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,68,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,69,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,69,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,70,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,70,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,70,3,0,SK,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,70,4,1,SK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,70,5,0,SK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,71,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,71,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,72,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,72,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,72,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,72,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,73,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,73,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,74,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,74,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,74,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,74,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,75,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,76,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,77,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,77,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,78,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,78,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,79,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,79,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,79,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,79,4,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,80,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,80,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,80,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,80,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,80,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,81,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,81,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,81,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,81,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,81,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,81,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,82,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,82,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,82,3,1,SJ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,82,4,0,SJ,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,83,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,83,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,83,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,83,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,84,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,84,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,84,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,84,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,84,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,85,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,86,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,87,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,87,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,87,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,87,4,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,88,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,88,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,88,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,88,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,88,5,0,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,89,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,89,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,89,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,89,4,0,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,89,5,1,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,89,6,0,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,90,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,91,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,91,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,91,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,91,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,91,5,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,91,6,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,91,7,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,92,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,93,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,94,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,94,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,95,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,95,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,95,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,95,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,95,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,95,6,1,HJ,24,10,"[""call"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,96,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,96,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,96,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,96,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,96,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,97,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,98,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,98,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,98,3,1,SK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,98,4,0,SK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,99,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,99,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,99,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,99,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,99,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,100,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,100,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,100,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,100,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,100,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,100,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,101,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,101,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,101,3,1,HQ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,101,4,0,HQ,8,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,101,5,1,HQ,16,6,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,102,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,102,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,102,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,102,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,102,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,103,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,103,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,103,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,103,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,103,5,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,103,6,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,103,7,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,104,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,104,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,104,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,104,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,104,5,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,105,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,105,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,105,3,1,,10,4,"[""call"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,106,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,106,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,106,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,106,4,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,107,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,107,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,108,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,109,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,109,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,109,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,109,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,109,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,109,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,110,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,110,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,110,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,110,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,111,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,112,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,112,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,112,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,112,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,112,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,112,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,113,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,113,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,113,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,113,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,114,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,114,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,114,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,114,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,114,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,114,6,1,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,115,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,115,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,116,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,117,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,117,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,117,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,117,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,118,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,118,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,118,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,118,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,118,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,118,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,119,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,119,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,119,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,119,4,0,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,119,5,1,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,119,6,0,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,120,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,120,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,120,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,120,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,120,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,120,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,121,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,122,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,122,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,122,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,122,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,122,5,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,123,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,123,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,123,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,123,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,123,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,123,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,124,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,124,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,124,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,124,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,124,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,124,6,1,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,125,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,125,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,125,3,0,SJ,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,125,4,1,SJ,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,126,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,127,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,128,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,128,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,129,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,129,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,130,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,130,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,130,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,130,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,131,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,131,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,131,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,131,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,131,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,131,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,132,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,132,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,132,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,132,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,133,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,133,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,133,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,133,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,133,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,133,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,134,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,134,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,135,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,135,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,136,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,137,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,137,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,138,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,138,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,138,3,1,HK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,138,4,0,HK,8,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,139,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,140,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,140,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,141,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,142,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,142,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,143,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,143,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,143,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,143,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,143,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,143,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,144,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,144,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,144,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,2,fold,1
+run-lhnkpttj,144,4,0,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,145,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,145,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,145,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,145,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,146,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,146,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,146,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,146,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,147,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,147,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,147,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,147,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,147,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,147,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,148,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,148,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,149,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,149,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,149,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,149,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,149,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,149,6,1,HQ,24,10,"[""call"", ""fold""]",2,fold,0,call,1
+run-lhnkpttj,150,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,150,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,150,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,150,4,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,150,5,1,SK,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,151,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,151,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,151,3,0,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,151,4,1,SK,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,151,5,0,SK,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,152,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,152,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,152,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,152,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,152,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,152,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,153,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,153,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,153,3,0,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,153,4,1,HK,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,153,5,0,HK,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,154,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,155,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,155,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,155,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,155,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,155,5,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,155,6,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,155,7,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,156,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,156,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,156,3,0,SK,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,156,4,1,SK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,156,5,0,SK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,157,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,157,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,157,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,157,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,157,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,157,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,158,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,158,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,158,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,158,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,158,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,158,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,159,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,159,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,160,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,160,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,160,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,160,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,161,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,161,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,161,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,161,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,161,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,161,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,162,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,163,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,163,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,164,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,164,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,164,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,164,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,164,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,164,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,165,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,166,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,166,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,167,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,167,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,167,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,167,4,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,168,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,168,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,168,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,168,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,168,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,168,6,1,HK,24,10,"[""call"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,169,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,169,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,169,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,169,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,169,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,169,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,170,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,170,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,170,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,170,4,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,170,5,1,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,170,6,0,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,171,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,171,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,171,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,171,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,171,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,172,1,1,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,173,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,173,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,173,3,0,HJ,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,173,4,1,HJ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,173,5,0,HJ,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,174,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,174,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,174,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,174,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,174,5,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,175,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,176,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,176,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,176,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,176,4,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,176,5,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,177,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,177,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,177,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,177,4,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,177,5,1,SK,16,6,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,178,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,178,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,178,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,178,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,178,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,178,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,179,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,179,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,179,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,179,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,179,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,180,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,180,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,180,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,180,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,180,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,180,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,181,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,181,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,182,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,182,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,182,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,182,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,182,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,182,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,183,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,183,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,183,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,183,4,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,184,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,184,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,184,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,184,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,184,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,184,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,185,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,185,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,185,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,185,4,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,185,5,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,186,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,186,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,186,3,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,186,4,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,186,5,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,187,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,187,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,187,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,187,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,187,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,187,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,188,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,188,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,188,3,1,HK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,188,4,0,HK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,189,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,189,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,189,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,189,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,189,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,189,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,190,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,191,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,191,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,191,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,191,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,191,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,191,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,192,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,193,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,193,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,193,3,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,193,4,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,193,5,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,194,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,194,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,194,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,194,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,194,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,194,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,195,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,195,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,196,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,196,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,197,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,198,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,199,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,199,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,199,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,199,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,199,5,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,199,6,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,199,7,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,200,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,200,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,201,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,201,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,202,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,202,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,202,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,202,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,202,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,202,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,203,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,203,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,203,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,203,4,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,204,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,204,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,204,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,204,4,0,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,205,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,205,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,205,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,205,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,206,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,206,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,207,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,207,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,207,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,207,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,207,5,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,208,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,208,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,208,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,208,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,208,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,208,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,209,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,209,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,210,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,211,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,211,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,211,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,211,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,212,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,213,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,214,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,214,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,215,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,215,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,215,3,0,SK,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,215,4,1,SK,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,216,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,216,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,216,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,216,4,0,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,216,5,1,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,216,6,0,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,217,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,218,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,218,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,218,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,218,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,218,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,219,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,219,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,219,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,219,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,219,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,219,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,220,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,220,2,1,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,220,3,0,HJ,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,220,4,1,HJ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,220,5,0,HJ,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,221,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,221,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,221,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,221,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,221,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,221,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,222,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,222,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,222,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,222,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,222,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,223,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,223,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,223,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,223,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,223,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,223,6,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,224,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,224,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,224,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,224,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,224,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,224,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,225,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,225,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,225,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,225,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,225,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,226,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,227,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,228,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,229,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,229,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,230,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,231,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,232,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,232,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,233,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,233,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,233,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,233,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,233,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,233,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,234,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,234,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,234,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,234,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,234,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,234,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,235,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,235,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,235,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,235,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,235,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,235,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,236,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,236,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,236,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,236,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,236,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,237,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,237,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,237,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,237,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,238,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,238,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,238,3,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,238,4,1,SJ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,238,5,0,SJ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,239,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,239,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,239,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,239,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,239,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,239,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,240,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,240,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,240,3,1,HK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,240,4,0,HK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,241,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,241,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,242,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,242,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,242,3,1,HQ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,242,4,0,HQ,8,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,243,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,243,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,243,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,243,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,244,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,245,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,245,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,246,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,246,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,247,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,247,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,247,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,247,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,247,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,247,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,248,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,248,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,249,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,249,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,249,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,249,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,249,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,249,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,250,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,251,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,251,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,251,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,251,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,252,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,252,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,253,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,254,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,254,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,254,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,254,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,254,5,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,254,6,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,254,7,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,255,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,255,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,255,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,255,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,256,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,256,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,257,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,257,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,257,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,257,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,257,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,257,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,258,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,258,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,258,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,258,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,258,5,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,258,6,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,258,7,1,SK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,259,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,259,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,259,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,259,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,259,5,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,259,6,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,260,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,260,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,260,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,260,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,260,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,261,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,261,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,262,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,263,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,263,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,263,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,263,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,263,5,0,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,264,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,264,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,264,3,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,264,4,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,264,5,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,265,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,266,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,266,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,266,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,266,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,266,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,267,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,267,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,267,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,267,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,267,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,268,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,268,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,268,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,268,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,268,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,269,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,269,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,270,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,270,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,271,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,271,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,271,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,271,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,271,5,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,272,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,272,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,272,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,272,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,272,5,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,273,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,273,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,274,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,274,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,274,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,274,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,274,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,275,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,275,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,276,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,276,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,276,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,276,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,276,5,0,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,277,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,277,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,277,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,277,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,277,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,277,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,278,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,278,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,278,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,278,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,278,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,278,6,1,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,279,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,280,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,280,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,280,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,280,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,280,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,280,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,281,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,281,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,281,3,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,281,4,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,281,5,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,282,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,282,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,282,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,282,4,1,SK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,282,5,0,SK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,282,6,1,SK,24,10,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,283,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,284,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,284,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,284,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,284,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,284,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,285,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,285,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,285,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,285,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,285,5,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,286,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,286,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,286,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,286,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,286,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,286,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,287,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,288,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,288,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,288,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,288,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,289,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,289,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,289,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,289,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,289,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,289,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,290,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,290,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,291,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,292,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,293,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,293,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,293,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,293,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,293,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,294,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,294,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,294,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,294,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,294,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,295,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,295,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,295,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,295,4,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,295,5,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,295,6,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,296,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,297,1,1,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,298,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,299,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,299,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,299,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,299,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,299,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,299,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,300,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,301,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,302,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,302,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,302,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,302,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,303,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,304,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,304,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,304,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,304,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,304,5,0,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,305,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,305,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,305,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,305,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,305,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,305,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,306,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,306,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,306,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,306,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,306,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,306,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,307,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,307,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,307,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,307,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,308,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,308,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,309,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,309,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,309,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,309,4,0,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,309,5,1,HK,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,310,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,310,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,310,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,310,4,0,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,311,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,311,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,311,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,311,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,311,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,311,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,312,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,312,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,312,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,312,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,312,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,313,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,313,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,313,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,313,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,313,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,313,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,314,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,315,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,315,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,315,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,315,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,315,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,316,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,317,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,317,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,317,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,317,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,317,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,317,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,318,1,1,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,0,call,1
+run-lhnkpttj,319,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,319,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,319,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,319,4,0,HK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,320,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,320,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,320,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,320,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,320,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,320,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,321,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,321,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,321,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,321,4,1,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,321,5,0,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,321,6,1,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,322,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,322,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,322,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,322,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,322,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,322,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,323,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,323,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,323,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,323,4,0,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,323,5,1,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,323,6,0,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,324,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,324,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,324,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,324,4,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,324,5,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,325,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,325,2,0,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,325,3,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,325,4,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,325,5,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,325,6,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,325,7,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,326,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,327,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,327,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,328,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,328,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,328,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,328,4,0,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,328,5,1,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,328,6,0,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,329,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,329,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,329,3,1,HQ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,329,4,0,HQ,8,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,329,5,1,HQ,16,6,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,330,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,330,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,330,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,330,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,330,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,330,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,331,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,331,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,332,1,1,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,333,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,333,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,333,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,333,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,333,5,0,SK,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,334,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,334,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,334,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,334,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,334,5,0,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,334,6,1,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,334,7,0,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,335,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,335,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,335,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,335,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,336,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,336,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,336,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,336,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",3,check,1,raise,1
+run-lhnkpttj,336,5,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,336,6,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,337,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,337,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,337,3,0,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,337,4,1,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,1,raise,1
+run-lhnkpttj,338,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,338,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,338,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,338,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,338,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,338,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,339,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,339,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,339,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,339,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,339,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,340,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,340,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,341,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,341,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,341,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,341,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,341,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,342,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,342,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,343,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,343,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,343,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,343,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,344,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,345,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,345,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,345,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,345,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,345,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,345,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,346,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,347,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,347,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,347,3,0,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,347,4,1,SK,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,347,5,0,SK,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,348,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,348,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,348,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,348,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,349,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,349,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,349,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,349,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,349,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,349,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,350,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,350,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,350,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,350,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,350,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,350,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,351,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,351,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,352,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,352,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,353,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,353,2,1,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,354,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,354,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,355,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,355,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,356,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,356,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,356,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,356,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,356,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,357,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,357,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,357,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,357,4,1,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,357,5,0,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,357,6,1,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,358,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,358,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,358,3,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,358,4,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,359,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,359,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,359,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,359,4,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,359,5,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,360,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,360,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,360,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,360,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,360,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,360,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,361,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,361,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,361,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,361,4,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,361,5,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,362,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,362,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,363,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,363,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,363,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,363,4,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,363,5,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,363,6,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,364,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,364,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,364,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,364,4,0,HJ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,365,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,365,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,365,3,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,365,4,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,366,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,367,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,368,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,368,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,369,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,369,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,369,3,0,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,369,4,1,HJ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,369,5,0,HJ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,370,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,370,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,370,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,370,4,1,HK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,3,check,1
+run-lhnkpttj,370,5,0,HK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,371,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,371,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,371,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,371,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,371,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,371,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,372,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,373,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,373,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,374,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,374,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,374,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,374,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,374,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,374,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,375,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,375,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,375,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,375,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,375,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,376,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,0,call,1
+run-lhnkpttj,376,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,376,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,376,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,376,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,377,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,378,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,378,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,378,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,378,4,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,378,5,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,379,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,379,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,379,3,0,SQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,379,4,1,SQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,379,5,0,SQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,380,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,380,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,380,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,380,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,380,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,380,6,1,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,381,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,381,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,381,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,381,4,1,HQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,2,fold,1
+run-lhnkpttj,381,5,0,HQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,381,6,1,HQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,382,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,382,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,382,3,1,,10,4,"[""call"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,382,4,0,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,382,5,1,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,382,6,0,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,383,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,383,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,383,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,383,4,0,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,383,5,1,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,383,6,0,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,384,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,384,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,384,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,384,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,384,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,384,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,385,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,385,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,385,3,1,SK,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,385,4,0,SK,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,386,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,386,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,386,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,386,4,1,HJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,386,5,0,HJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,386,6,1,HJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,387,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,387,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,388,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,2,fold,1
+run-lhnkpttj,388,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,388,3,1,HQ,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,388,4,0,HQ,8,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,388,5,1,HQ,16,6,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,389,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,389,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,389,3,1,HJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,389,4,0,HJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,390,1,1,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,390,2,0,,4,2,"[""raise"", ""fold"", ""check""]",3,check,3,check,0
+run-lhnkpttj,390,3,1,HK,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,390,4,0,HK,8,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,391,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,392,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,392,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,392,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,392,4,1,HK,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,392,5,0,HK,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,392,6,1,HK,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,393,1,0,,3,1,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,394,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,394,2,0,,6,2,"[""call"", ""raise"", ""fold""]",2,fold,2,fold,0
+run-lhnkpttj,395,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,395,2,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,395,3,1,HQ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,395,4,0,HQ,12,4,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,395,5,1,HQ,20,8,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,396,1,0,,3,1,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,396,2,1,,4,2,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,396,3,0,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,396,4,1,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,396,5,0,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,397,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,397,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,397,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,397,4,0,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,397,5,1,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,397,6,0,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,398,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,398,2,1,,6,2,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,398,3,0,SJ,8,4,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,398,4,1,SJ,12,4,"[""call"", ""raise"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,399,1,1,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,2,fold,1
+run-lhnkpttj,399,2,0,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,399,3,1,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,399,4,0,SJ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,399,5,1,SJ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,399,6,0,SJ,24,10,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,400,1,0,,3,1,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,400,2,1,,6,2,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,400,3,0,,10,4,"[""call"", ""fold""]",0,call,0,call,0
+run-lhnkpttj,400,4,1,SQ,12,6,"[""raise"", ""fold"", ""check""]",1,raise,1,raise,0
+run-lhnkpttj,400,5,0,SQ,16,6,"[""call"", ""raise"", ""fold""]",1,raise,1,raise,0
+run-lhnkpttj,400,6,1,SQ,24,10,"[""call"", ""fold""]",0,call,0,call,0

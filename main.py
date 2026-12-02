@@ -58,7 +58,8 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                    likelihood_path=None, calibration_hands=2000, calibration_seed=1729,
                    noise_rate=0.0, noise_seed=None, linucb_alpha=1.0,
                    linucb_window_size=30, linucb_discount_factor=0.95,
-                   bayesian_window_size=30, bayesian_decay_factor=0.95):
+                   bayesian_window_size=30, bayesian_decay_factor=0.95,
+                   experiment_metadata=None):
     """Evaluate one player-0 agent against switching player-1 policies.
 
     agent is rule_based, linucb, linucb_windowed, linucb_discounted,
@@ -109,6 +110,8 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
               'observation_noise': {'rate': noise.rate, 'seed': noise_seed,
                                     'model': 'uniform_other_legal_action',
                                     'target': 'learner_observations_of_opponent'}}
+    if experiment_metadata is not None:
+        config['experiment'] = experiment_metadata
     if isinstance(learner, LinUCBAgent):
         config['linucb'] = {'variant': learner.variant, 'alpha': learner.alpha}
         if learner.variant == 'windowed':
@@ -201,6 +204,10 @@ def run_simulation(num_games=100, seed=42, opponent_names=('random',),
                                         'expected_utilities': json.dumps(learner.last_utilities),
                                         'posterior': json.dumps(learner.posterior)})
                 elif player_id == 0 and isinstance(learner, LinUCBAgent):
+                    decisions.writerow({'run_id': run_id, 'hand_id': index + 1,
+                                        'decision_index': decision, 'seconds': elapsed,
+                                        'expected_utilities': '', 'posterior': ''})
+                elif player_id == 0:
                     decisions.writerow({'run_id': run_id, 'hand_id': index + 1,
                                         'decision_index': decision, 'seconds': elapsed,
                                         'expected_utilities': '', 'posterior': ''})

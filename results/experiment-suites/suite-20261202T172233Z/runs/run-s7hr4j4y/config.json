@@ -1,0 +1,75 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 2000,
+  "seed": 118,
+  "opponent_seed": 119,
+  "opponents": [
+    "maniac",
+    "calling_station"
+  ],
+  "opponent_schedule": {
+    "mode": "ordered",
+    "seed": null,
+    "strategies": [
+      "maniac",
+      "calling_station"
+    ]
+  },
+  "switch_every": 100,
+  "learner": "bayesian_windowed",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.0,
+    "seed": 120,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "strategy_similarity",
+    "condition_id": "distinct-maniac-calling_station-starts-maniac",
+    "condition": {
+      "similarity_group": "distinct",
+      "similarity_pair": [
+        "maniac",
+        "calling_station"
+      ],
+      "similarity_score": 0.5843739570421596,
+      "starting_style": "maniac",
+      "switch_interval_hands": 100
+    },
+    "replicate_seed": 118,
+    "suite_id": "suite-20261202T172233Z"
+  },
+  "bayesian": {
+    "variant": "windowed",
+    "strategies": [
+      "tight_aggressive",
+      "loose_aggressive",
+      "tight_passive",
+      "loose_passive",
+      "maniac",
+      "calling_station"
+    ],
+    "prior": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "calibration": {
+      "hands_per_strategy": 2000,
+      "seed": 1729,
+      "probe": "alternating seats; random and rule_based"
+    },
+    "planner": "one response then showdown; optimal fold/call to raise",
+    "window_size": 30
+  }
+}

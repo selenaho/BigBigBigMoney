@@ -1,0 +1,45 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 2000,
+  "seed": 110,
+  "opponent_seed": 111,
+  "opponents": [
+    "maniac"
+  ],
+  "opponent_schedule": {
+    "mode": "ordered",
+    "seed": null,
+    "strategies": [
+      "maniac"
+    ]
+  },
+  "switch_every": 2000,
+  "learner": "linucb",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.0,
+    "seed": 112,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "observation_noise",
+    "condition_id": "maniac-noise-0",
+    "condition": {
+      "opponent_style": "maniac",
+      "noise_rate": 0.0
+    },
+    "replicate_seed": 110,
+    "suite_id": "suite-20261202T172233Z"
+  },
+  "linucb": {
+    "variant": "standard",
+    "alpha": 1.0
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "game": "leduc-holdem",
+  "num_games": 2000,
+  "seed": 116,
+  "opponent_seed": 117,
+  "opponents": [
+    "maniac"
+  ],
+  "opponent_schedule": {
+    "mode": "ordered",
+    "seed": null,
+    "strategies": [
+      "maniac"
+    ]
+  },
+  "switch_every": 2000,
+  "learner": "bayesian",
+  "learner_seat": 0,
+  "action_names": [
+    "call",
+    "raise",
+    "fold",
+    "check"
+  ],
+  "observation_noise": {
+    "rate": 0.2,
+    "seed": 118,
+    "model": "uniform_other_legal_action",
+    "target": "learner_observations_of_opponent"
+  },
+  "experiment": {
+    "name": "observation_noise",
+    "condition_id": "maniac-noise-0.2",
+    "condition": {
+      "opponent_style": "maniac",
+      "noise_rate": 0.2
+    },
+    "replicate_seed": 116,
+    "suite_id": "suite-20261202T172233Z"
+  },
+  "bayesian": {
+    "variant": "standard",
+    "strategies": [
+      "tight_aggressive",
+      "loose_aggressive",
+      "tight_passive",
+      "loose_passive",
+      "maniac",
+      "calling_station"
+    ],
+    "prior": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "calibration": {
+      "hands_per_strategy": 2000,
+      "seed": 1729,
+      "probe": "alternating seats; random and rule_based"
+    },
+    "planner": "one response then showdown; optimal fold/call to raise"
+  }
+}

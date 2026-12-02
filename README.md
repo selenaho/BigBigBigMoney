@@ -180,3 +180,56 @@ run folders to the evaluator. Grouping uses agent and noise rate only, so supply
 comparable runs and avoid duplicate seeds. Error bars describe variability across
 runs, not confidence intervals; one run cannot establish an average noise effect.
 Changed learner decisions can change later game trajectories even with matched seeds.
+
+## Full experiment suite
+
+Run the four experiment matrices, aggregate the recorded metrics, and generate
+the summary artifacts with:
+
+```sh
+python -m experiments.run_suite
+```
+
+The suite compares seven player agents: the rule-based baseline, standard,
+windowed, and discounted LinUCB, and standard, windowed, and decay Bayesian.
+Runs use matched seeds 101-120 and 2,000 hands per run by default. All Bayesian
+runs reuse one likelihood model calibrated with 2,000 hands per style at seed
+1729. Window variants use size 30; discounted variants use factor 0.95; LinUCB
+uses alpha 1.0. Override seeds or run length for a pilot, for example
+`--seeds 101-102 --num-games 100`.
+
+The four experiments are:
+
+- **Stationary opponents:** each of the six styles is held fixed for a run.
+- **Switching frequency:** the opponent switches among the six styles every
+  25, 50, 100, or 200 hands.
+- **Observation noise:** rates 0, 0.1, 0.2, and 0.4 are tested against fixed
+  `tight_passive` and `maniac` styles.
+- **Strategy similarity:** two pairs with the lowest and two with the highest
+  mean Jensen-Shannon divergence are selected from the six styles. Divergence
+  is measured over a seeded set of legal observations; both starting orders
+  are run, with switches every 100 hands.
+
+The captured metrics include reward per hand, opponent style and switch labels,
+observed action corruption, decision time, and (for Bayesian agents) posterior
+beliefs. The evaluator averages each run’s metrics across matched seeds, reports
+95% bootstrap intervals and paired reward differences, and calculates reward-
+based adaptation speed for switching experiments. Recovery is measured against
+the same agent’s stationary mean reward for the new style, using a 10-hand
+rolling mean, a 0.25 chip/hand tolerance, and three consecutive qualifying
+hands. Unrecovered switches are capped at the segment length and also counted
+as failures.
+
+The completed full suite used seeds 101-120, 2,000 hands per run, 26 conditions,
+and 3,640 runs. Its manifest and raw run logs are in
+`results/experiment-suites/suite-20261202T172233Z/`. Summary graphs and metric
+reports are in
+`results/experiment-suites/suite-20261202T172233Z/summary-graphs/`.
+`manifest.json` records the experiment conditions, seeds, agent parameters,
+similarity pairs, calibration details, and metric settings.
+
+To regenerate the graphs from a completed suite:
+
+```sh
+python -m experiments.evaluate --suite-manifest results/experiment-suites/suite-20261202T172233Z/manifest.json
+```
